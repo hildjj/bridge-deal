@@ -129,7 +129,7 @@ export class Hand extends Inspected {
   public constructor(name: string) {
     super();
     this.name = name;
-    this.dir = name.toLowerCase() as Direction;
+    this.dir = name.toLowerCase() as unknown as Direction;
   }
 
   public get points(): number {
@@ -484,7 +484,10 @@ export class Deal extends Inspected {
   public dealer: Direction = Direction.NORTH;
   public bids: Bid[] = [];
   public hands = [
-    new Hand('North'), new Hand('East'), new Hand('South'), new Hand('West'),
+    new Hand('North'),
+    new Hand('East'),
+    new Hand('South'),
+    new Hand('West'),
   ];
 
   public constructor(num?: bigint) {

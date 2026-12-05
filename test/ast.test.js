@@ -1,5 +1,5 @@
 import {Direction, Vuln} from '../docs/js/card.js';
-import {default as assert, equal, throws} from 'node:assert';
+import {default as assert, equal, throws} from 'node:assert/strict';
 import {DealRules} from '../docs/js/ast.js';
 import snap from 'snappy-snaps';
 import {test} from 'node:test';

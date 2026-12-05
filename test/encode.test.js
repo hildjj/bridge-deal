@@ -3,7 +3,7 @@ import {
   compressString,
   decompressString,
 } from '../docs/js/encode.js';
-import {equal} from 'node:assert';
+import {equal} from 'node:assert/strict';
 import {test} from 'node:test';
 
 const txt = 'north\n  13-15, balanced\n  bid 1N: 13-15';
