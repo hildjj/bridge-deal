@@ -57,13 +57,24 @@ export function initMonaco(
         },
         symbols: /[=><!~?:&|+\-*/^%]+/,
         keywords: [
-          'bid', 'vuln', 'dealer',
+          'bid',
+          'vuln',
+          'dealer',
         ],
         typeKeywords: [
-          'north', 'south', 'east', 'west',
+          'north',
+          'south',
+          'east',
+          'west',
         ],
         operators: [
-          '<=', '>=', '=', '+', '%', '$', ',',
+          '<=',
+          '>=',
+          '=',
+          '+',
+          '%',
+          '$',
+          ',',
         ],
       });
 

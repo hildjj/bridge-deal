@@ -32,13 +32,24 @@ export function initMonaco(elemId, onChange) {
                 },
                 symbols: /[=><!~?:&|+\-*/^%]+/,
                 keywords: [
-                    'bid', 'vuln', 'dealer',
+                    'bid',
+                    'vuln',
+                    'dealer',
                 ],
                 typeKeywords: [
-                    'north', 'south', 'east', 'west',
+                    'north',
+                    'south',
+                    'east',
+                    'west',
                 ],
                 operators: [
-                    '<=', '>=', '=', '+', '%', '$', ',',
+                    '<=',
+                    '>=',
+                    '=',
+                    '+',
+                    '%',
+                    '$',
+                    ',',
                 ],
             });
             editor = monaco.editor.create(document.getElementById(elemId), {

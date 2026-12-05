@@ -28,7 +28,7 @@ slashes to the end of that line.
 
 Bids are unconditional, for all matching hands.  Examples:
 
-```
+```txt
 bid P
 bid 1C!: 16+, artificial
 bid X: Takeout
@@ -44,7 +44,7 @@ You can set a variable with `$var = text`.  Only text type variables are
 supported.  Variables can only be used in bids, referenced with `${var}`.
 Example:
 
-```
+```txt
 $suit = C
 bid 1${suit}: At least 3 ${suit}.
 ```
@@ -104,7 +104,7 @@ The current supported criteria parts are:
 
 Example:
 
-```
+```txt
 %points = 4, 3
 north
   13-15, 4414, D%points >= 3 // Either diamond ace or king
@@ -119,7 +119,7 @@ to the current state.
 
 Example:
 
-```
+```txt
 north
   !11-13, balanced // Reject any 11-13 point balanced hands
   !<8 // Reject any hand with less than 8 points
@@ -131,7 +131,7 @@ Criteria starting with `!!` will discard any hand NOT matching these criteria.
 Multiple filters at the same level are independent from one another, and all
 apply to the current state.  Example:
 
-```
+```txt
 north
   !!11-13, balanced // Reject any hands that are not 11-13 points, balanced
 ```
@@ -143,7 +143,7 @@ have an set of criteria with no `!` in front.  If the current deal does not
 meet the first set of criteria, then the next set of acceptance criteria are
 checked.  Example:
 
-```
+```txt
 South
   !4-7, 6+M // Not constructive major responses
   !4-7, 7+m // Not constructive minor responses

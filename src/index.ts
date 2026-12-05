@@ -377,7 +377,6 @@ prev.onclick = (): void => {
 };
 
 copy.onclick = (): void => {
-  // eslint-disable-next-line n/no-unsupported-features/node-builtins
   navigator?.clipboard.writeText(window.location.href);
 };
 
@@ -426,7 +425,6 @@ share.onclick = async (): Promise<void> => {
   u.searchParams.append('name', state.name);
   u.searchParams.append('stamp', String(state.stamp));
   u.searchParams.append('code', await compressString(snap()));
-  // eslint-disable-next-line n/no-unsupported-features/node-builtins
   await navigator?.clipboard.writeText(u.href);
 };
 

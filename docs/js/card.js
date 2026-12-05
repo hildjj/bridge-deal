@@ -384,7 +384,10 @@ export class Deal extends Inspected {
     dealer = Direction.NORTH;
     bids = [];
     hands = [
-        new Hand('North'), new Hand('East'), new Hand('South'), new Hand('West'),
+        new Hand('North'),
+        new Hand('East'),
+        new Hand('South'),
+        new Hand('West'),
     ];
     constructor(num) {
         super();

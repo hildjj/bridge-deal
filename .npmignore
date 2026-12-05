@@ -6,7 +6,7 @@
 .fiveserverrc
 .github/
 .hostlocal.js
-.ncurc
+.ncurc.js
 .pnpm-store/
 .vscode/
 calldds.js
