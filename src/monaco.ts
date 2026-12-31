@@ -22,7 +22,7 @@ export function initMonaco(
   return new Promise((resolve, _reject) => {
     require.config({
       paths: {
-        vs: 'https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.47.0/min/vs',
+        vs: 'https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.58.0/min/vs',
       },
     });
 

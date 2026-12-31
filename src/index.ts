@@ -338,7 +338,7 @@ db.init().then(async () => {
     id: 'bridge-deal-next',
     label: 'Next Deal',
     keybindings: [
-      monaco.KeyMod.WinCtrl | monaco.KeyCode.KeyN,
+      (monaco.KeyMod.WinCtrl as number) | (monaco.KeyCode.KeyN as number),
     ],
     contextMenuGroupId: 'navigation',
     run: () => nextDeal(),

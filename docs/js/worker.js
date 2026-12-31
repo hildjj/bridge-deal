@@ -65,7 +65,9 @@ Promise.all([
         }
         let d = undefined;
         let tries = 0;
-        if ((typeof e.data.num === 'bigint') && (e.data.num >= 0n)) {
+        if ((typeof e.data === 'object') &&
+            (typeof e.data?.num === 'bigint') &&
+            (e.data.num >= 0n)) {
             d = new Deal(e.data.num);
         }
         else {
